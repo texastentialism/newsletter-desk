@@ -1,0 +1,16 @@
+{
+  "name": "newsletter-desk",
+  "description": "Editorial and email subagents for people who write, build, or automate newsletters.",
+  "owner": {
+    "name": "texastentialism",
+    "url": "https://github.com/texastentialism"
+  },
+  "plugins": [
+    {
+      "name": "newsletter-desk",
+      "source": "./",
+      "description": "Six subagents for newsletters: lead advisor, voice editor, sourcing editor, HTML email engineer, mobile email reviewer, and copywriter.",
+      "category": "writing"
+    }
+  ]
+}

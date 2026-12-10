@@ -1,0 +1,13 @@
+{
+  "name": "newsletter-desk",
+  "version": "0.1.0",
+  "description": "Six Claude Code subagents for newsletters: a lead advisor, voice editor, sourcing editor, HTML email engineer, mobile email reviewer, and voice-matched copywriter. Every attributed rule links to its source.",
+  "author": {
+    "name": "texastentialism",
+    "url": "https://github.com/texastentialism"
+  },
+  "homepage": "https://github.com/texastentialism/newsletter-desk",
+  "repository": "https://github.com/texastentialism/newsletter-desk",
+  "license": "MIT",
+  "keywords": ["newsletter", "email", "editorial", "copywriting", "html-email", "accessibility", "subagents"]
+}
