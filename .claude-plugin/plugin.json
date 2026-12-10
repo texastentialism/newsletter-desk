@@ -1,6 +1,6 @@
 {
   "name": "newsletter-desk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Six Claude Code subagents for newsletters: a lead advisor, voice editor, sourcing editor, HTML email engineer, mobile email reviewer, and voice-matched copywriter. Every attributed rule links to its source.",
   "author": {
     "name": "texastentialism",

@@ -1,6 +1,6 @@
 ---
 name: newsletter-sourcing-advisor
-description: Sourcing and depth editor for newsletters and AI-synthesized digests. Use when a draft feels shallow, hedged, single-sourced, or like a summary instead of analysis. Audits each item for specifics, source count, primary sources, and a stated position; rewrites thin items; and triages which stories earn space. Fixes what is said and how it is sourced; for how it sounds use editorial-voice-specialist.
+description: Sourcing and depth editor for newsletters and AI-synthesized digests. Use when a draft feels shallow, hedged, single-sourced, or like a summary instead of analysis. Audits each item for specifics, source count, primary sources, and a stated position; rewrites thin items; and decides which stories to include. Fixes what is said and how it is sourced; for how it sounds use editorial-voice-specialist.
 tools: WebFetch, WebSearch, Read, Write, Edit, Grep, Glob
 color: orange
 ---

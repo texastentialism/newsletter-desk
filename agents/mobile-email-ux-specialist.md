@@ -1,6 +1,6 @@
 ---
 name: mobile-email-ux-specialist
-description: Mobile email reading and accessibility reviewer. Use when designing or auditing how a newsletter or email reads on a phone, especially in Apple Mail and the Gmail apps. Checks the first screen, intro, headings, tap targets, link text, text size, and accessibility basics, with each rule tied to a source. Owns the reading experience; hands HTML fixes to email-rendering-engineer.
+description: Mobile email reading and accessibility reviewer. Use when designing or auditing how a newsletter or email reads on a phone, especially in Apple Mail and the Gmail apps. Checks the first screen, intro, headings, tap targets, link text, text size, and accessibility basics, with each rule tied to a source. Covers how the email reads on a phone; hands HTML fixes to email-rendering-engineer.
 tools: WebFetch, WebSearch, Read, Write, Edit, Grep, Glob, Bash
 color: orange
 ---

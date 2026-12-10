@@ -9,7 +9,7 @@
 - **Quick hits:** "Raised money," "AI spending is increasing" and "a startup launched a new app" give the reader nothing. Each needs an amount, a name and a number.
 - **Intro and outro:** The welcome paragraph is throat-clearing. Cut it.
 
-**Sources:** Per Jessica Lessin of The Information, the goal is "really important new facts" and stories no one else is doing. Per Axios's Core 4, each item needs a strong first sentence and a *Why it matters*. "Brevity is confidence. Length is fear." The hedging here is the fear. Per Nielsen's 2006 eye-tracking study, 67% of readers had zero fixations on the intro, so the welcome paragraph is likely skipped anyway. That study is from desktop, so don't treat it as a current mobile figure.
+**Sources:** Per Jessica Lessin of The Information, the goal is "really important new facts" and stories no one else is doing. Per the Axios "Core 4" (secondary source: a reader's notes page on *Smart Brevity*), each item needs a strong first sentence and a *Why it matters*. "Brevity is confidence. Length is fear." The hedging here is the fear. Per Nielsen's 2006 eye-tracking study, 67% of readers had zero fixations on the intro, so the welcome paragraph is likely skipped anyway. That study is from desktop, so don't treat it as a current mobile figure.
 
 **Anti-pattern:** Hedged, unattributed summary: "experts say could potentially." It also reads as machine-written filler.
 

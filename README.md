@@ -1,8 +1,8 @@
 # newsletter-desk
 
-> An editorial desk for your newsletter, with its sources attached.
+> Six Claude Code agents that plan, edit, source-check, and build a newsletter.
 
-Six Claude Code subagents for people who write, build, or automate a newsletter. One plans the issue, and the others edit the voice, check the sourcing, build the HTML, review it on a phone, and write the subject line. When an agent credits a rule to Axios, The Hustle, Apple, or Nielsen Norman Group, the agent file links the source, and the agent is told to say "my judgment" when it has none.
+For people who write, build, or automate a newsletter. When an agent credits a rule to Axios, The Hustle, Apple, or Nielsen Norman Group, the agent file links the source. When an agent has no source for a rule, it is told to label the rule as its own judgment.
 
 ## The Agents
 
@@ -10,9 +10,9 @@ Six Claude Code subagents for people who write, build, or automate a newsletter.
 |---|---|
 | `newsletter-advisor` | Decide the whole-issue question first: structure, what leads, what to cut. Routes detail work to the others. |
 | `editorial-voice-specialist` | Line-edit prose that reads like a model wrote it. Audits, rewrites, or drafts against a reader brief. |
-| `newsletter-sourcing-advisor` | Find thin, single-source, or hedged items, rewrite them for depth, and triage which stories earn space. |
+| `newsletter-sourcing-advisor` | Find thin, single-source, or hedged items, rewrite them for depth, and decide which stories to include. |
 | `email-rendering-engineer` | Audit or write HTML email: dark mode, Outlook for Windows, Gmail style limits and clipping. |
-| `mobile-email-ux-specialist` | Check how an email reads on a phone: the first screen, tap targets, headings, link text, accessibility. |
+| `mobile-email-ux-specialist` | Cover how an email reads on a phone: the first screen, tap targets, headings, link text, accessibility. |
 | `copywriter` | Write subject lines, preview text, headlines, and calls to action in your project's voice. It reads your voice guide or asks for one, and never changes a fact. |
 
 The [`examples/`](examples/) folder has a deliberately flawed sample issue, a flawed sample email, and the unedited output of each agent run against them.
@@ -73,7 +73,7 @@ claude plugin validate .
 
 The tests use only the Python standard library and make no network calls. They check frontmatter fields, that every URL an agent uses is listed in its Sources, that every handoff names an agent this plugin ships, the manifests, the list of cut claims, and that rules once misattributed don't reappear under a named source.
 
-## How It Was Built
+## Credits
 
 Built with Claude Code.
 

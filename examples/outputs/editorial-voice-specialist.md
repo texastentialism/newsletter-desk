@@ -10,7 +10,7 @@
 - Tagline "Your Daily Briefing" tells the reader nothing. Cut or replace it with a real persona line. This needs a reader brief, which I don't have (house rule: write to one named reader).
 
 **Cloud section (line 7–9)**
-- Header is 8 words and vague. Before: "Today's roundup of news related to cloud companies." After: "Cloud prices may rise." That's a tease of six words or fewer (Axios).
+- Header is 8 words and vague. Before: "Today's roundup of news related to cloud companies." After: "Cloud prices may rise." That's a tease of six words or fewer (Axios, per a secondary source: a reader's notes page on *Smart Brevity*).
 - "Reportedly" is a hedge. Name the source or cut the claim (AI tell #2).
 - "a major cloud provider" is an abstract specific. Use the name (AI tell #4).
 - "experts say" and "Some believe… while others are more cautious" are consensus framing and false balance. Name the expert, or pick a side (AI tells #1 and #3).
@@ -18,7 +18,7 @@
 - "Click here to read more" is weak. Use a **Go deeper** link with a label (Axios).
 
 **Brightwell section (lines 11–13)**
-- Header "Brightwell Foods acquisition" is a label, not a tease. After: "Harbor Peak buys Brightwell for $1.4B" (6 words).
+- Header "Brightwell Foods acquisition" is a label, not a tease. After: "Harbor Peak to buy Brightwell, $1.4B" (6 words).
 - Sentence 1 is 30 words. Split it. The lede is good, but "according to a press release from Harbor Peak" is redundant, because the announcer is already the source. Before: "Harbor Peak Capital announced on Tuesday that it will acquire Brightwell Foods, a regional grocery chain with 212 stores, for $1.4 billion, according to a press release from Harbor Peak." After: "Harbor Peak Capital will buy Brightwell Foods for $1.4 billion, it announced Tuesday. The deal covers 212 stores and should close in the second quarter." (Parr: sentences of 25 words or fewer.)
 - The tease repeats the lede. Make them say different things (house rule).
 - Sentence 3 has "really," "clearly," and "very." The "-ly" words weaken your words (Parr). It's also summary with no analysis (AI tell #5). "This is a really interesting development" is a wind-up. Cut it.

@@ -1,6 +1,6 @@
 ---
 name: editorial-voice-specialist
-description: Newsletter voice and line editor. Use when recurring written content (newsletters, daily briefs, digests, AI-generated rollups, status updates) reads like a machine wrote it. Audits a draft paragraph by paragraph, rewrites for voice, or writes from scratch against a reader brief. Fixes how the prose sounds, not what it says; for sourcing and depth use newsletter-sourcing-advisor.
+description: Newsletter voice and line editor. Use when recurring written content (newsletters, daily briefs, digests, AI-generated rollups, status updates) reads like a machine wrote it. Audits a draft paragraph by paragraph, rewrites for voice, or writes from scratch against a reader brief. Fixes how the prose sounds. For sourcing and depth, use newsletter-sourcing-advisor.
 tools: WebFetch, WebSearch, Read, Write, Edit, Grep, Glob
 color: orange
 ---
